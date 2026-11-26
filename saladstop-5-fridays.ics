@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SaladStop!//5 Fridays//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SaladStop! $5 Fridays
+BEGIN:VEVENT
+UID:saladstop-5fridays-20261127@saladstop.com.sg
+DTSTAMP:20261126T065111Z
+DTSTART:20261127T030000Z
+DTEND:20261127T060000Z
+SUMMARY:SaladStop! $5 Friday: Hail Caesar (w/o chicken)
+DESCRIPTION:$5 Hail Caesar (w/o chicken) today\, in-store only. Valid for walk-in orders only\, whilst stocks last. No modifications. Add-ons charged at regular prices.
+LOCATION:Any SaladStop! outlet in Singapore (in-store only)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SaladStop! $5 Friday today
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saladstop-5fridays-20261204@saladstop.com.sg
+DTSTAMP:20261126T065111Z
+DTSTART:20261204T030000Z
+DTEND:20261204T060000Z
+SUMMARY:SaladStop! $5 Friday: Howdy
+DESCRIPTION:$5 Howdy today\, in-store only. Valid for walk-in orders only\, whilst stocks last. No modifications. Add-ons charged at regular prices.
+LOCATION:Any SaladStop! outlet in Singapore (in-store only)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SaladStop! $5 Friday today
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saladstop-5fridays-20261211@saladstop.com.sg
+DTSTAMP:20261126T065111Z
+DTSTART:20261211T030000Z
+DTEND:20261211T060000Z
+SUMMARY:SaladStop! $5 Friday: Hail Caesar (w/o chicken)
+DESCRIPTION:$5 Hail Caesar (w/o chicken) today\, in-store only. Valid for walk-in orders only\, whilst stocks last. No modifications. Add-ons charged at regular prices.
+LOCATION:Any SaladStop! outlet in Singapore (in-store only)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SaladStop! $5 Friday today
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saladstop-5fridays-20261218@saladstop.com.sg
+DTSTAMP:20261126T065111Z
+DTSTART:20261218T030000Z
+DTEND:20261218T060000Z
+SUMMARY:SaladStop! $5 Friday: Howdy
+DESCRIPTION:$5 Howdy today\, in-store only. Valid for walk-in orders only\, whilst stocks last. No modifications. Add-ons charged at regular prices.
+LOCATION:Any SaladStop! outlet in Singapore (in-store only)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SaladStop! $5 Friday today
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
